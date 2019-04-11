@@ -1,3 +1,17 @@
+# 2019-04-11
+
+## Vad jag har gjort
+* Skapat möjligheter att redigera inlägg och diskussioner.
+* Gjort så att bilder som laddas upp sparas med slumpmässiga namn.
+* Skrivit lite mer i projektplanen.
+
+## Problem som jag haft
+* Det var lite krångligt att få securerandom modulen att fungera i samband med att spara slumpmässiga namn till bilderna. Detta löste jag genom att först dela upp filnamnet i två delar, separerat efter punkter. ex. "fil.jpg" => ["fil", "jpg"]. Därefter tilldelade jag en slumpmässig sträng det första elementet i arrayen med securerandom. Efter konkatenerade jag de två elementen till en gemensam sträng, som nu blev det nya filnamnet till bilden.
+
+## Vad jag ska göra nästa gång
+* Göra en profilsida som respektive användare kan redigera. Denna sida kan också visas av andra användare på sidan, men de kan inte redigera den om sidan inte är deras egna 
+* Skapa möjligheten att följa diskussioner så att man lätt kan nå dem utan att behöva navigera genom hela strukturen. Alla diskussioner som en användare följer ska vara samlade på en och samma sida.
+
 # 2019-04-05
 
 ## Vad jag har gjort
