@@ -1,3 +1,16 @@
+# 2019-04-19
+
+## Vad jag har gjort
+* Lagt till en profilsida där man kan skriva lite om sig själv.
+* Gjort så att man kan följa diskussioner för att enkelt kunna hitta dem, en lista av alla följda diskussioner kan man nå genom profilsidan. Härifrån kan man också sluta följa diskussioner.
+
+## Problem som jag haft
+* Jag stötte inte på några problem den här gången.
+
+## Vad jag ska göra nästa gång
+* Lägga till redigeringsmöjligheter för lösenord, användarnamn och emailaddress från profilsidan.
+* Fortsätta skriva på projektplanen.
+
 # 2019-04-11
 
 ## Vad jag har gjort
