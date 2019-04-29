@@ -1,3 +1,16 @@
+# 2019-04-28
+
+## Vad jag har gjort
+* Skrivit mer på arkitekturen i projektplanen.
+* Lagt till möjligheten att ändra användarnamn, lösenord och mailaddress.
+
+## Problem som jag haft
+* Allt gick bra idag.
+
+## Vad jag ska göra nästa gång
+* Skriva färdigt projektplanen.
+* Göra så att man behöver skriva in sitt lösenord två gånger vid registrering.
+
 # 2019-04-19
 
 ## Vad jag har gjort
