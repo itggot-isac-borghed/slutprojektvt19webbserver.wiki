@@ -7,7 +7,7 @@
 * Lagt till så att man behöver repetera sitt lösenord vid registrering.
 
 ## Problem som jag haft
-* Det fanns ett litet syntaxfel i min kod som jag skrev förra gången, på ett ställa hade jag glömt att stänga en parantes. Detta fixade jag dock lätt, sedan fungerade koden normalt.
+* Det fanns ett litet syntaxfel i min kod som jag skrev förra gången, på ett ställe hade jag glömt att stänga en parentes. Detta fixade jag dock lätt, sedan fungerade koden normalt.
 
 ## Vad jag ska göra nästa gång
 * Filma genomgång av sidan.
