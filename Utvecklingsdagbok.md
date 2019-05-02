@@ -1,3 +1,17 @@
+# 2019-05-02
+
+## Vad jag har gjort
+* Skrivit funktionalitet i projektplanen.
+* Ritat sekvensidagram för registrering och hämtning av följda diskussioner.
+* Gjort färdigt ER diagrammet.
+* Lagt till så att man behöver repetera sitt lösenord vid registrering.
+
+## Problem som jag haft
+* Det fanns ett litet syntaxfel i min kod som jag skrev förra gången, på ett ställa hade jag glömt att stänga en parantes. Detta fixade jag dock lätt, sedan fungerade koden normalt.
+
+## Vad jag ska göra nästa gång
+* Filma genomgång av sidan.
+
 # 2019-04-28
 
 ## Vad jag har gjort
