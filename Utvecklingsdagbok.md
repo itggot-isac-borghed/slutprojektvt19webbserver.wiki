@@ -1,6 +1,19 @@
 # 2019-05-02
 
 ## Vad jag har gjort
+* Filmat genomgång av sidan.
+* Fixat några problem med redigering av profil.
+* Gjort så att man inte kan ändra någon annans mail, användarnamn eller lösenord om man är inloggad på ett annat konto.
+
+## Problem som jag haft
+* Problemet som jag hade med redigering av profil funktionaliteten var att jag i några if satser hade skrivit att ett tomt input fält gav en tom array, när det egentligen ger en tom sträng. När jag ändrat dem till tomma strängar så fungerade allt.
+
+## Vad jag ska göra nästa gång
+* Projekt är nu färdigt för inlämning.
+
+# 2019-05-02
+
+## Vad jag har gjort
 * Skrivit funktionalitet i projektplanen.
 * Ritat sekvensidagram för registrering och hämtning av följda diskussioner.
 * Gjort färdigt ER diagrammet.
