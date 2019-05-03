@@ -8,8 +8,7 @@
 ## Problem som jag haft
 * Problemet som jag hade med redigering av profil funktionaliteten var att jag i några if satser hade skrivit att ett tomt input fält gav en tom array, när det egentligen ger en tom sträng. När jag ändrat dem till tomma strängar så fungerade allt.
 
-## Vad jag ska göra nästa gång
-* Projekt är nu färdigt för inlämning.
+## Projekt färdig för inlämning
 
 # 2019-05-02
 
