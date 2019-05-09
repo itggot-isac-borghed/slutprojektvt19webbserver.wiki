@@ -1,4 +1,16 @@
-# 2019-05-02
+# 2019-05-09
+
+## Vad jag har gjort
+* Lagt till en gemfile till projektet.
+* Skrivit dokumentation till controller och model.
+
+## Problem som jag haft
+* Allt gick bra den här gången.
+
+## Vad jag ska göra nästa gång
+* Skriva färdigt dokumentationen.
+
+# 2019-05-03
 
 ## Vad jag har gjort
 * Filmat genomgång av sidan.
