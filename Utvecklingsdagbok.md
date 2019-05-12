@@ -1,3 +1,14 @@
+# 2019-05-12
+
+## Vad jag har gjort
+* Skrivit dokumentation.
+
+## Problem som jag haft
+* Allt har gått bra idag.
+
+## Vad jag ska göra nästa gång
+* Få feedback på projektet och förbättra det.
+
 # 2019-05-09
 
 ## Vad jag har gjort
