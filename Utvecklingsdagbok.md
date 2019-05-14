@@ -1,3 +1,16 @@
+# 2019-05-14
+
+## Vad jag har gjort
+* Skrivit om all källkod och databasen till engelska.
+* Lagt till pw repetering vid pw byte.
+* Tagit bort den sista sessionen i model.
+
+## Problem som jag haft
+* Jag har inte haft några problem den här gången.
+
+## Vad jag ska göra nästa gång
+* Komplettera mer?
+
 # 2019-05-12
 
 ## Vad jag har gjort
